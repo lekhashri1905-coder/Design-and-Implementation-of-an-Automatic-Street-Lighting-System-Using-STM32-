@@ -241,7 +241,9 @@ GND  -----| GND           |
 ---
 
 ## Expected Output
-<img width="589" height="497" alt="image" src="https://github.com/user-attachments/assets/a44d20cf-2d49-464d-9ff1-9d8be34b09aa" />
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/414a1e47-417d-49ce-a759-33faef0f33de" />
+
 
 
 ### Bright Condition
